@@ -111,12 +111,12 @@ The clean, untransformed 20 % test set is saved as [`test_data.csv`](test_data.c
 
 ## 3. GitHub Repository Link
 
-**Repository:** <https://github.com/TanishkaShah-BITS/Machine-Learning-Classification>
+**Repository:** <https://github.com/TanishkaShah-BITS/Machine-Learning-Classification-Model>
 
 ### Repository structure
 
 ```
-Machine-Learning-Classification/
+Machine-Learning-Classification-Model/
 ├── README.md                     <- this document
 ├── requirements.txt              <- Python dependencies
 ├── test_data.csv                 <- the 20 % stratified test split used for all metrics
@@ -144,8 +144,8 @@ The notebook is organised to follow the assignment steps:
 
 ```bash
 # 0. get the code
-git clone https://github.com/TanishkaShah-BITS/Machine-Learning-Classification.git
-cd Machine-Learning-Classification
+git clone https://github.com/TanishkaShah-BITS/Machine-Learning-Classification-Model.git
+cd Machine-Learning-Classification-Model
 
 # 1. install dependencies (tested on Python 3.12)
 pip install -r requirements.txt
