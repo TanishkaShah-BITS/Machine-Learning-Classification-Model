@@ -1,0 +1,9 @@
+# Libraries for the hotel-cancellation classification notebook (tested on Python 3.12).
+# scikit-learn is pinned exactly: the saved .joblib models in model/saved_models were created
+# with 1.5.1 and can only be loaded reliably with that same version.
+scikit-learn==1.5.1
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.9
+joblib>=1.4
+notebook>=6.5

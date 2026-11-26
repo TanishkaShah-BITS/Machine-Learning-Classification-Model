@@ -1,0 +1,6 @@
+model,best_params,cv_mcc,tuning_seconds
+Logistic Regression,"{'C': 0.1, 'class_weight': 'balanced'}",0.5113,16.3
+Decision Tree,"{'class_weight': 'balanced', 'criterion': 'entropy', 'max_depth': 12, 'min_samples_leaf': 1}",0.5546,40.8
+kNN,"{'n_neighbors': 25, 'weights': 'distance'}",0.4844,36.8
+Naive Bayes,{'var_smoothing': 0.01},0.3421,5.0
+Random Forest (Ensemble),"{'class_weight': 'balanced_subsample', 'max_features': 0.3, 'min_samples_leaf': 3}",0.6179,161.4

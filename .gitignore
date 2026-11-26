@@ -1,0 +1,21 @@
+# Python cache / build artefacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+#Dataset Folder
+data/
+
+#Model files
+**saved_models/
